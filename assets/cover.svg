@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
 <rect width="1200" height="630" fill="#0f2a52"/>
-<text x="80" y="150" font-family="Noto Sans TC, sans-serif" font-size="34" fill="#8fb4e8" font-weight="700">AI 與工作・研究報告</text>
-<text x="80" y="250" font-family="Noto Sans TC, sans-serif" font-size="64" fill="#ffffff" font-weight="800">先消失的不是工作</text>
-<text x="80" y="340" font-family="Noto Sans TC, sans-serif" font-size="64" fill="#ffffff" font-weight="800">是工作的入門版</text>
-<text x="80" y="440" font-family="Noto Sans TC, sans-serif" font-size="32" fill="#c9d9f2">LLM 三波衝擊、未來需求與金錢價值・完整報告</text>
-<text x="80" y="540" font-family="Noto Sans TC, sans-serif" font-size="26" fill="#8fb4e8">IMF / WEF / Anthropic / Stanford / BLS / 104 數據</text>
+<text x="80" y="140" font-family="Noto Sans TC, sans-serif" font-size="34" fill="#8fb4e8" font-weight="700">2026 實測報告・AI 與工作</text>
+<text x="80" y="245" font-family="Noto Sans TC, sans-serif" font-size="66" fill="#ffffff" font-weight="800">AI 沒有先搶走工作</text>
+<text x="80" y="340" font-family="Noto Sans TC, sans-serif" font-size="66" fill="#ffffff" font-weight="800">它先關上了入口</text>
+<text x="80" y="445" font-family="Noto Sans TC, sans-serif" font-size="32" fill="#c9d9f2">企業花更多、也更挑剔：工作、薪資與台灣職場</text>
+<text x="80" y="540" font-family="Noto Sans TC, sans-serif" font-size="26" fill="#8fb4e8">Stanford / WEF / McKinsey / PwC / BLS / 104 數據</text>
 </svg>
